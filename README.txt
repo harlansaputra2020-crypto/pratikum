@@ -1,0 +1,1 @@
+Import belajar_api.sql ke phpMyAdmin, lalu salin folder ini ke htdocs dan buka praktikum3.html
